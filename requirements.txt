@@ -1,0 +1,17 @@
+# Dependencias del Sistema de Control de Calidad en Fábrica
+
+# Framework GUI multiplataforma
+flet>=0.24.0
+
+# Cálculos estadísticos - Distribución Hipergeométrica
+scipy>=1.11.0
+numpy>=1.24.0
+
+# Generación de gráficas
+matplotlib>=3.8.0
+
+# Generación de reportes PDF
+reportlab>=4.0.0
+
+# Base de datos
+# SQLite viene incluido en Python

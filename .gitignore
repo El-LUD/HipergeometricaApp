@@ -1,0 +1,66 @@
+# Bytecode compilado de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribuciones y builds
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+
+# Entornos virtuales
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Archivos de sistema
+Thumbs.db
+.DS_Store
+
+# Base de datos temporal
+*.db
+database/calidad.db
+
+# Reportes y gráficas generadas
+reports/*.pdf
+reports/*.png
+reports/*.jpg
+
+# Logs
+*.log
+logs/
+
+# Archivos temporales
+temp/
+tmp/
+*.tmp
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Cobertura de pruebas
+.coverage
+htmlcov/
+
+# Editor de configuración
+.editorconfig
+
+# Archivos locales
+local_settings.py
+
+# Configuración específica del usuario
+.env
+.env.local
+config_local.py
